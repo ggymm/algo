@@ -1,0 +1,6 @@
+{
+    "name": "algo",
+    "type": "module",
+    "module": "index.ts",
+    "private": true
+}

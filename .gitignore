@@ -1,0 +1,16 @@
+# IDE
+/.idea
+/.vscode
+/.claude
+
+# Out
+/dist
+
+# Bun
+/node_modules/
+
+# MacOS
+.DS_Store
+Thumbs.db
+
+# Project
